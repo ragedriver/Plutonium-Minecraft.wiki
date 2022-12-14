@@ -49,6 +49,10 @@ From the video settings menu,press on "Sodium Video Settings",this will open the
 
 -Disable all the details,and check only the ones you want.Disabling all will give you a HUGE performance boost and makes everything smoother,but everything will look like a legacy minecraft version(may be a benefit for nostalgia tho)
 
+5.Extras
+
+-Enable "Reduce Resolution on macOS" if you are using a device that's running Apple's macOS.This will improve the performance by halfing down the resolution on retina display.I didn't tested this because I don't got any apple device and I don't have time to set up a macos kvm.
+
 # **Java Arguments**
 
 Open your minecraft launcher,go into your profile options and scroll down until you find the java arguments,backup them and replace them with the ones on this wiki,change your ram according to your needs by changing -Xms(This is the minimum ram allocated to minecraft) and the -Xmx(This is the maximum allowed ram that can be used by minecraft).More allocated RAM may increase your performance,but minecraft is not good with huge amounts of ram,so this really depends on every machine,test out with different amounts of RAM and see the best results for your own machine!
