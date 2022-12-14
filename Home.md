@@ -5,7 +5,10 @@
 On this wiki,you will find useful informations about Optimization Pack on how to build it from source,tweaking your game to get the best performance and all the official & community forks for OP,and many more things!
 ---
 Explore the Optimization Pack Wiki by choosing your destination:
+
 [Home (Current Page)](https://github.com/TherionRO/Minecraft-Optimization-Pack/wiki)
+
 [Tweaks](https://github.com/TherionRO/Minecraft-Optimization-Pack/wiki/Tweaks)
+
 
 ---
