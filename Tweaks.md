@@ -49,6 +49,14 @@ From the video settings menu,press on "Sodium Video Settings",this will open the
 
 -Disable all the details,and check only the ones you want.Disabling all will give you a HUGE performance boost and makes everything smoother,but everything will look like a legacy minecraft version(may be a benefit for nostalgia tho)
 
+# **Java Arguments**
+
+Open your minecraft launcher,go into your profile options and scroll down until you find the java arguments,backup them and replace them with the ones on this wiki,change your ram according to your needs by changing -Xms(This is the minimum ram allocated to minecraft) and the -Xmx(This is the maximum allowed ram that can be used by minecraft).More allocated RAM may increase your performance,but minecraft is not good with huge amounts of ram,so this really depends on every machine,test out with different amounts of RAM and see the best results for your own machine!
+
+1.Aikar's flags
+
+` -Xms6G -Xmx6G -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1`
+
 
 
 
