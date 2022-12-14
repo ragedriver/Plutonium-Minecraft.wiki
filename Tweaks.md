@@ -34,7 +34,23 @@ To acces the video settings,first go to the main menu,click on the options/setti
 From the video settings menu,press on "Sodium Video Settings",this will open the sodium settings.
 
 1.General Tab : 
--
+
+-VSync Off,Max Framerate to unlimited,render distance to 6-8 chunks.
+
+2.Animations
+
+-Uncheck "All",disabling this will remove all the animations from your game,making everything feel smoother and your framerate should increase,but if you want animations leave "All" on and disable only the animations you don't want.
+
+3.Particles
+
+-Uncheck "All",disabling this will remove all the particles from your game,giving you a better performance overall,but you may wan't some particles and again,choose only the particles you really want and need.
+
+4.Details
+
+-Disable all the details,and check only the ones you want.Disabling all will give you a HUGE performance boost and makes everything smoother,but everything will look like a legacy minecraft version(may be a benefit for nostalgia tho)
+
+
+
 
 
 
