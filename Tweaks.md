@@ -57,6 +57,25 @@ Open your minecraft launcher,go into your profile options and scroll down until 
 
 ` -Xms6G -Xmx6G -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1`
 
+# **Operating System**
+
+We always recommend linux for minecraft,minecraft on linux just runs better and smoother,compared to windows I get 30%-35% more FPS and it is very stable,on windows i would sometimes get lag spikes,on linux everything is smoother,but we still wan't to give you some optimizations for your operating system.
+
+## Windows
+
+1.Debloat your windows by installing a custom Win10 build or using this script to debloat your current installed windows : 
+
+[Link for Windows Debloater Script](https://github.com/Sycnex/Windows10Debloater)
+
+By debloating windows,some components and background services of windows will be removed or disabled,making everything feels smoother,not just minecraft,you will get more performance on every single game you play,this is a very huge performance boost.Or better switch to linux 😆
+
+2.Debloat your NVIDIA GPU Driver : 
+
+By debloating your nvidia driver,you remove the telemetry & bloatware present in the driver published by nvidia,follow this tutorial on youtube on how to debloat your NVIDIA Driver,this..again.. will boost all the games,not just minecraft.
+
+[YouTube Tutorial On How To Debloat NVIDIA GPU Driver](https://www.youtube.com/watch?v=DCmMkOgSVEY)
+
+
 
 
 
