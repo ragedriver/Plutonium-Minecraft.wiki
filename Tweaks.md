@@ -79,6 +79,18 @@ By debloating your nvidia driver,you remove the telemetry & bloatware present in
 
 [YouTube Tutorial On How To Debloat NVIDIA GPU Driver](https://www.youtube.com/watch?v=DCmMkOgSVEY)
 
+3.System management & cleanup
+
+You can also do some more things to make minecraft run better.This may not increase the FPS too much but will make minecraft boot faster and load/create worlds faster.
+
+- Delete files that you are not using from your drive
+
+- Update your graphics driver and debloat it
+
+- Defragment your drive using the Optimize tool present in Windows (Only do this if you have an HDD!Don't do it if you are on a SSD!)
+
+- Use the Clean Up tool present in Windows,make sure to uncheck the boxes that may delete some files you are using.
+
 
 
 
