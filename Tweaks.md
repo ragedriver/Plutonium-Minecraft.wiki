@@ -91,6 +91,10 @@ You can also do some more things to make minecraft run better.This may not incre
 
 - Use the Clean Up tool present in Windows,make sure to uncheck the boxes that may delete some files you are using.
 
+## Linux
+
+### For NVIDIA GPU Users
+
 
 
 
