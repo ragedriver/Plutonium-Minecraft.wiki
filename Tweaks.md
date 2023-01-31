@@ -101,6 +101,8 @@ You can also do some more things to make minecraft run better.This may not incre
 
 `Arch based distributions : read the Arch Wiki on cpu frequency scaling,as this can be different on most DEs` - [Arch Wiki Link](https://wiki.archlinux.org/title/CPU_frequency_scaling)
 
+`Debian based distributions : read the Debian Wiki on cpu frequency scaling` - [Debian Wiki Link](https://wiki.debian.org/CpuFrequencyScaling)
+
 ### GPU Optimizations - Nvidia
 
 
