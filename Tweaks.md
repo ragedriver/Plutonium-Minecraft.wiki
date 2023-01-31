@@ -103,6 +103,9 @@ You can also do some more things to make minecraft run better.This may not incre
 
 `Debian based distributions : read the Debian Wiki on cpu frequency scaling` - [Debian Wiki Link](https://wiki.debian.org/CpuFrequencyScaling)
 
+`Fedora based distributions : read this ask fedora post on cpu frequency scaling` - [Ask Fedora Link](https://ask.fedoraproject.org/t/how-to-increasing-performance-by-changing-cpu-governor-and-reducing-swappiness/10006)
+
+
 ### GPU Optimizations - Nvidia
 
 
