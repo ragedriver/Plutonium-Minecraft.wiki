@@ -99,7 +99,7 @@ You can also do some more things to make minecraft run better.This may not incre
 
 - The performance governor for linux will always pick the highest p-state for your cpu,that means the frequency will always stay on the highest value possible when in use,this will increase performance overall on your system as this will push and maximize the cpu performance for all actions,without performance balancing or power saving features.This will increase your minecraft fps by 3%-4% from my testings and will make the game smoother,but your machine will consume more energy as it stays on the maximum frequency possible.Your cpu will also throttle faster if you don't have a proper cooling system.
 
-`Arch based distributions : read the [Arch Wiki](https://wiki.archlinux.org/title/CPU_frequency_scaling) on cpu frequency scaling,as this can be different on most DEs`
+`Arch based distributions : read the Arch Wiki on cpu frequency scaling,as this can be different on most DEs` - [Arch Wiki Link](https://wiki.archlinux.org/title/CPU_frequency_scaling)
 
 ### For NVIDIA GPU Users
 
