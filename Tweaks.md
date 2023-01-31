@@ -93,6 +93,8 @@ You can also do some more things to make minecraft run better.This may not incre
 
 ## Linux
 
+### CPU Optimizations
+
 ### For NVIDIA GPU Users
 
 
