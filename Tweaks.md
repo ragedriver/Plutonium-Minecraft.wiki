@@ -93,7 +93,13 @@ You can also do some more things to make minecraft run better.This may not incre
 
 ## Linux
 
-### Specific Distros Tweaks
+### Specific Linux Distros
+
+### Arch Linux
+
+For improving your system performance on Arch Linux,we highly recommend you to check out those 2 pages from the arch wiki:
+[Improving Arch Linux system performance](https://wiki.archlinux.org/title/Improving_performance)
+[Improving Arch Linux gaming performance](https://wiki.archlinux.org/title/Gaming#Improving_performance)
 
 
 ### CPU Optimizations
