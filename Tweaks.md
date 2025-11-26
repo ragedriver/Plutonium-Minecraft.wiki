@@ -108,6 +108,11 @@ You can also do some more things to make minecraft run better.This may not incre
 
 ### GPU Optimizations - Nvidia
 
+1. If you have a newer Nvidia GPU model it is highly recommended to use the nvidia-open driver instead of the previous proprietary nvidia package.
+
+If you're on Arch,we recommend you to check out this official arch wiki page for NVIDIA:
+[NVIDIA Arch Linux wiki page](https://wiki.archlinux.org/title/NVIDIA)
+
 
 
 
