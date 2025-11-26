@@ -93,6 +93,9 @@ You can also do some more things to make minecraft run better.This may not incre
 
 ## Linux
 
+### Specific Distros Tweaks
+
+
 ### CPU Optimizations
 
 1.Change governor to Performance
