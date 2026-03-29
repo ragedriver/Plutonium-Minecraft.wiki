@@ -6,7 +6,7 @@ Main Menu
 ---
 On this wiki,you will find useful informations about Plutonium, tweaking your operating system and game for the best performance and many more!
 
-Explore the Optimization Pack Wiki by choosing your destination:
+Explore the Plutonium Wiki by choosing your destination:
 
 [Home (Current Page)](https://github.com/TherionRO/Minecraft-Optimization-Pack/wiki)
 
