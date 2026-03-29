@@ -8,9 +8,9 @@ On this wiki,you will find useful informations about Plutonium, tweaking your op
 
 Explore the Plutonium Wiki by choosing your destination:
 
-[Home (Current Page)](https://github.com/TherionRO/Minecraft-Optimization-Pack/wiki)
+[Home (Current Page)](https://github.com/ragedriver/Plutonium-Minecraft/wiki)
 
-[Tweaks](https://github.com/TherionRO/Minecraft-Optimization-Pack/wiki/Tweaks)
+[Tweaks](https://github.com/ragedriver/Plutonium-Minecraft/wiki/Tweaks)
 
 
 ---
