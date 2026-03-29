@@ -69,7 +69,7 @@ We always recommend linux for minecraft,minecraft on linux just runs better and 
 
 1.Debloat your windows by installing a custom Win10 build or using this script to debloat your current installed windows : 
 
-[Link for Windows Debloater Script](https://github.com/Sycnex/Windows10Debloater)
+[Link for Windows Debloater Script](https://github.com/christitustech/winutil)
 
 By debloating windows,some components and background services of windows will be removed or disabled,making everything feels smoother,not just minecraft,you will get more performance on every single game you play,this is a very huge performance boost.Or better switch to linux 😆
 
