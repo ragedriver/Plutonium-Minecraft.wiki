@@ -6,6 +6,8 @@ Main Menu
 ---
 On this wiki,you will find useful informations about Plutonium, tweaking your operating system and game for the best performance and many more!
 
+ℹ️ Starting with Plutonium 5.1.0, config is pre-optimized for performance.
+
 Explore the Plutonium Wiki by choosing your destination:
 
 [Home (Current Page)](https://github.com/ragedriver/Plutonium-Minecraft/wiki)
